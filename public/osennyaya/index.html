@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><style id="site-cursor">@media (pointer:fine){html,video,input,textarea{cursor:url('../img/cursor-a1.png') 1 1,auto;cursor:-webkit-image-set(url('../img/cursor-a1.png') 1x,url('../img/cursor-a2.png') 2x) 1 1,auto;cursor:image-set(url('../img/cursor-a1.png') 1x,url('../img/cursor-a2.png') 2x) 1 1,auto}a,button,label,[role=button]{cursor:url('../img/cursor-hot-a1.png') 1 1,pointer;cursor:-webkit-image-set(url('../img/cursor-hot-a1.png') 1x,url('../img/cursor-hot-a2.png') 2x) 1 1,pointer;cursor:image-set(url('../img/cursor-hot-a1.png') 1x,url('../img/cursor-hot-a2.png') 2x) 1 1,pointer}}</style>
+<title>Osennyaya istoriya · Humo Arena</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Onest:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0B0B0F; --ink:#FFFFFF; --muted:#9C9AA3;
+  --fire:#FC4001; --orange:#FC7703; --coral:#FF7762; --pink:#FF5C8A; --chrome:#D8DCE6;
+  --grad:linear-gradient(135deg,#FF7762 0%,#FF6080 50%,#FF8A0F 100%);
+  --display:"Unbounded","Arial Black",system-ui,sans-serif;
+  --text:"Onest",system-ui,-apple-system,"Segoe UI",Helvetica,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+
+/* cover */
+.hero{position:relative;min-height:clamp(560px,56vw,900px);display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(1.1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 60% at 50% 55%,rgba(11,11,15,.15),rgba(11,11,15,.85) 85%),linear-gradient(transparent 60%,var(--bg))}
+.hero-in{text-align:center;padding-block:120px 80px}
+.series{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px;font:500 14px/1 var(--text);color:var(--muted)}
+.series span{padding:6px 10px;border:1px solid rgba(255,255,255,.18);border-radius:999px}
+.series span.on{border-color:var(--fire);color:var(--ink)}
+h1{margin:0 auto;max-width:15ch;font:900 clamp(40px,8vw,112px)/.92 var(--display);letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
+h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin:28px auto 0;max-width:36ch;color:#E9E6EE;font-size:clamp(17px,1.6vw,21px)}
+
+/* about */
+.about{max-width:1100px;margin:0 auto;padding-block:clamp(56px,9vw,120px);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.about .k,.txt .k{font:500 13px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--fire);margin-bottom:16px;display:block}
+.about h2{margin:0 0 20px;font:800 clamp(24px,2.8vw,38px)/1.08 var(--display);text-transform:uppercase}
+.about p{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.6;color:#EDEBF1}
+.facts{display:grid;gap:18px;border-top:1px solid rgba(255,255,255,.12);padding-top:20px}
+.facts div{display:grid;gap:4px}
+.facts b{font:500 12px/1.2 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.facts span{font:600 17px/1.4 var(--text)}
+.facts small{display:block;margin-top:6px;font:400 14px/1.4 var(--text);opacity:.6}
+
+/* text blocks */
+.txt{max-width:880px;margin:0 auto;padding-block:clamp(56px,9vw,120px);text-align:center;font-size:clamp(18px,1.7vw,21px);line-height:1.6;color:#EDEBF1}
+.txt.tight{padding-block:clamp(40px,6vw,80px)}
+
+/* media */
+.full{width:100%}
+.full video,.full img{width:100%;height:auto}
+.wide{max-width:1360px;margin:0 auto}
+.r{border-radius:22px;overflow:hidden}
+.tilt-l{transform:rotate(-1.6deg)}.tilt-r{transform:rotate(1.4deg)}
+.grid{display:grid;gap:clamp(10px,1.4vw,20px)}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid > *{min-width:0}
+.cell{border-radius:18px;overflow:hidden;background:#15151b}
+.cell video,.cell img{width:100%;height:100%;object-fit:cover}
+.tall{aspect-ratio:9/16}.port{aspect-ratio:1178/1600}.land{aspect-ratio:16/9}
+.cap{margin-top:12px;font:500 13px/1.4 var(--text);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* palette */
+.pal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;max-width:1200px;margin:0 auto}
+.sw{aspect-ratio:3/4;border-radius:16px;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;font:600 12px/1.4 var(--text)}
+.sw b{font:800 15px/1 var(--display);margin-bottom:6px;display:block}
+.gradbar{max-width:1200px;margin:10px auto 0;height:90px;border-radius:16px;background:var(--grad);display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:14px 18px;font:800 15px/1 var(--display)}
+
+.end{margin-top:clamp(56px,9vw,120px)}
+.end img{width:100%}
+
+/* reveal: the site adds .in to .frame elements as they scroll into view; the deck does it too when opened on its own */
+.frame{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.frame.tilt-l{transform:translateY(40px) rotate(-1.6deg)}.frame.tilt-r{transform:translateY(40px) rotate(1.4deg)}
+.frame.in{opacity:1;transform:none}.frame.in.tilt-l{transform:rotate(-1.6deg)}.frame.in.tilt-r{transform:rotate(1.4deg)}
+@media (prefers-reduced-motion:reduce){.frame{opacity:1;transform:none;transition:none}}
+
+@media (max-width:900px){
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pal{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .about{grid-template-columns:1fr}
+}
+@media (max-width:560px){.g2,.g3{grid-template-columns:1fr}.pal{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.sw{padding:8px;font-size:9px;border-radius:12px}.sw b{font-size:11px}.gradbar{flex-direction:column;align-items:flex-start;justify-content:flex-end}}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="hero">
+  <video src="video/arena-wide.mp4" poster="i/poster-arena-wide.jpg" autoplay muted loop playsinline aria-label="Humo Arena sahnasi"></video>
+  <div class="hero-in wrap">
+    <div class="series"><span>Humo Arena</span><span class="on">15-noyabr 2026</span><span>Toshkent</span></div>
+    <h1>Осенняя <em>история</em></h1>
+    <p>Kuzgi festivalning identifikatsiyasi va motion dizayni: logotip va afishalardan arena ekranlari va fud-zonalargacha.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about wrap frame">
+  <div>
+    <span class="k">Loyiha haqida</span>
+    <h2>Sovuq faslda iliq bayram</h2>
+    <p>Toshkentdagi Humo Arenada katta kuzgi konsert bo‘lib o‘tdi. Vazifa yilning sovuq paytida ham iliq va bayramona ko‘rinadigan festival obrazini yaratish edi. Identifikatsiyaning bosh qahramoni zarang bargi: yaltiroq va hajmli, u har bir ekran va afishani o‘rab turadi. Olovli palitra va qalin aksident shrift hammasini bir tizimga bog‘laydi, biletdan tortib sahna ustidagi ekrangacha.</p>
+  </div>
+  <div class="facts">
+    <div><b>Tashkilotchi</b><span>Tashkent Events</span></div>
+    <div><b>Joy</b><span>Humo Arena, Toshkent</span></div>
+    <div><b>Sana</b><span>15-noyabr 2026</span></div>
+    <div><b>Xedlaynerlar</b><span>Zivert, Rayhon, Bravo Orchestra, Milena</span></div>
+    <div><b>Ish</b><span>Logotip, identifikatsiya, sahna animatsiyalari, afishalar, merch, hudud dizayni, poligrafiya</span></div>
+    <div class="site-role"><b>Mening vazifam</b><span>Dizayner</span></div>
+    <div class="site-credit"><b>Studiya</b><span>Tasnif Group dizayn studiyasidagi faoliyatim davrida tayyorlangan<small>© Tasnif Group. Loyihaning mualliflik huquqlari studiyaga tegishli.</small></span></div>
+  </div>
+</section>
+
+<!-- LOGO + KEY VISUAL -->
+<section>
+  <div class="wide wrap frame"><img class="r" src="i/bb01.jpg" alt="«Osennyaya istoriya» key visual" loading="lazy"></div>
+  <div class="txt wrap frame">
+    <span class="k">Logotip</span>
+    Logotip aksident shriftda terilgan, «история» so‘zidagi «О» harfi o‘rnida zarang bargi turadi. Belgi gradiyentda ham, qora va oq fonda ham bir xil ishlaydi.
+  </div>
+  <div class="wide wrap grid g2">
+    <img class="r frame" src="i/bb03.jpg" alt="Logotip" loading="lazy">
+    <img class="r frame" src="i/bb08.jpg" alt="Zarang bargi" loading="lazy">
+  </div>
+</section>
+
+<!-- PALETTE -->
+<div class="txt wrap frame tight"><span class="k">Rang</span>Beshta iliq rang, yaltirash uchun xrom va qat’iy qora-oq juftligi.</div>
+<div class="wrap frame">
+  <div class="pal">
+    <div class="sw" style="background:#FC4001"><b>Olov</b>#FC4001</div>
+    <div class="sw" style="background:#FC7703;color:#1a0d00"><b>Apelsin</b>#FC7703</div>
+    <div class="sw" style="background:#FF7762;color:#1a0d00"><b>Marjon</b>#FF7762</div>
+    <div class="sw" style="background:#FF5C8A;color:#1a0610"><b>Pushti</b>#FF5C8A</div>
+    <div class="sw" style="background:linear-gradient(135deg,#F2F4F8,#C8CDD8,#F2F4F8);color:#0B0B0F"><b>Xrom</b>#D8DCE6</div>
+    <div class="sw" style="background:#0B0B0F;border:1px solid #2a2a30"><b>Qora</b>#0B0B0F</div>
+    <div class="sw" style="background:#fff;color:#0B0B0F"><b>Oq</b>#FFFFFF</div>
+  </div>
+  <div class="gradbar"><span>Gradiyent</span><span style="font:600 13px/1 var(--text)">#FF7762 → #FF6080 → #FF8A0F</span></div>
+</div>
+
+<!-- 3D LEAVES + SUPERGRAPHIC -->
+<div class="txt wrap frame">
+  <span class="k">Supergrafika</span>
+  Hajmli barglar kadr chetlarida turadi va doim format bilan kesiladi. Barg logotipdan uch-besh barobar katta, markaz esa bo‘sh qoladi: u yerda festival nomi turadi.
+</div>
+<div class="wide wrap grid g2">
+  <img class="r frame tilt-l" src="i/bb09.jpg" alt="3D barglar" loading="lazy">
+  <img class="r frame tilt-r" src="i/bb10.jpg" alt="Supergrafika tamoyili" loading="lazy">
+</div>
+<div class="wide wrap frame" style="margin-top:20px"><img class="r" src="i/bb12.jpg" alt="Patternlar" loading="lazy"></div>
+
+<!-- SCREEN ANIMATIONS -->
+<section>
+  <div class="txt wrap frame">
+    <span class="k">Motion</span>
+    Har bir artist uchun sahna markaziy ekraniga alohida zastavka. Barglar chetlarda sekin nafas oladi, ijrochi ismi markazda yig‘iladi. Ekran formati 1792×2432.
+  </div>
+  <div class="wide wrap grid g4">
+    <div class="frame"><div class="cell port"><video src="video/anim-zivert.mp4" poster="i/poster-anim-zivert.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Zivert</div></div>
+    <div class="frame"><div class="cell port"><video src="video/anim-rayhon.mp4" poster="i/poster-anim-rayhon.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Rayhon</div></div>
+    <div class="frame"><div class="cell port"><video src="video/anim-bravo.mp4" poster="i/poster-anim-bravo.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Bravo Orchestra</div></div>
+    <div class="frame"><div class="cell port"><video src="video/anim-milena.mp4" poster="i/poster-anim-milena.jpg" muted loop playsinline preload="none"></video></div><div class="cap">Milena</div></div>
+  </div>
+</section>
+
+<!-- ARENA -->
+<section>
+  <div class="txt wrap frame">
+    <span class="k">Arena</span>
+    Bir kechaga Humo Arena kuzga aylandi: sahna yonlarida olovli ekranlar, markaziy ekranda va gumbaz ostidagi kubda zastavkalar.
+  </div>
+  <div class="full frame"><video src="video/arena-screen.mp4" poster="i/poster-arena-screen.jpg" muted loop playsinline preload="none"></video></div>
+
+  <div class="wide wrap frame" style="margin-top:clamp(30px,5vw,60px)"><div class="cell land"><video src="video/stage-b.mp4" poster="i/poster-stage-b.jpg" muted loop playsinline preload="none"></video></div></div>
+  <div class="wide wrap grid g3" style="margin-top:20px">
+    <div class="frame"><div class="cell tall"><video src="video/cube-zivert.mp4" poster="i/poster-cube-zivert.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/screen-title.mp4" poster="i/poster-screen-title.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/screen-milena.mp4" poster="i/poster-screen-milena.jpg" muted loop playsinline preload="none"></video></div></div>
+  </div>
+
+  <div class="txt wrap frame">Sahna kunduzi, montaj paytida, va kechqurun, zal to‘lganda.</div>
+  <div class="wide wrap grid g3">
+    <img class="r frame" src="i/IMG_3166.jpg" alt="Konsertdan oldin sahna" loading="lazy">
+    <img class="r frame" src="i/IMG_3169.jpg" alt="Arena ekranlari" loading="lazy">
+    <img class="r frame" src="i/IMG_3194.jpg" alt="Konsert paytida zal" loading="lazy">
+  </div>
+
+  <div class="wide wrap grid g3" style="margin-top:20px">
+    <div class="frame"><div class="cell tall"><video src="video/concert-1.mp4" poster="i/poster-concert-1.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/concert-2.mp4" poster="i/poster-concert-2.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/concert-3.mp4" poster="i/poster-concert-3.jpg" muted loop playsinline preload="none"></video></div></div>
+  </div>
+</section>
+
+<!-- DAY OF FESTIVAL -->
+<section>
+  <div class="txt wrap frame">
+    <span class="k">Festival kuni</span>
+    Mehmonlar quyosh botishida Humo Arena oldida yig‘ildi: havo shari va barglardan qilingan ark. Ichkarida artistlar zastavkalari va finalgacha to‘la zal.
+  </div>
+  <div class="wide wrap grid g4">
+    <div class="frame"><div class="cell tall"><video src="video/am-arrival.mp4" poster="i/poster-am-arrival.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/am-balloon.mp4" poster="i/poster-am-balloon.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/am-redstage.mp4" poster="i/poster-am-redstage.jpg" muted loop playsinline preload="none"></video></div></div>
+    <div class="frame"><div class="cell tall"><video src="video/am-pinkshow.mp4" poster="i/poster-am-pinkshow.jpg" muted loop playsinline preload="none"></video></div></div>
+  </div>
+</section>
+
+<!-- POSTERS -->
+<div class="txt wrap frame">
+  <span class="k">Afishalar</span>
+  Har bir xedlayner o‘z afishasini oldi: markazda portret, atrofida xromlangan va yaltiroq barglar, pastda ism va sana. Afishalar shahar bo‘ylab siti-laytlarda osildi.
+</div>
+<div class="wrap grid g2" style="max-width:1100px;margin:0 auto"><img class="r frame" src="i/poster-zivert.jpg" alt="Zivert afishasi" loading="lazy"><img class="r frame" src="i/poster-rayhon.jpg" alt="Rayhon afishasi" loading="lazy"></div>
+<div class="wide wrap frame" style="margin-top:20px"><img class="r" src="i/citylights.jpg" alt="Siti-laytlar" loading="lazy"></div>
+
+<!-- MERCH -->
+<div class="txt wrap frame">
+  <span class="k">Merch</span>
+  Shoper, futbolka va krujkalar, hammasi o‘sha olovli ranglarda.
+</div>
+<div class="wide wrap grid g2">
+  <img class="r frame" src="i/bb18.jpg" alt="Shoperlar" loading="lazy">
+  <img class="r frame" src="i/bb21.jpg" alt="Futbolkalar" loading="lazy">
+</div>
+
+<!-- SPACE -->
+<section>
+  <div class="txt wrap frame">
+    <span class="k">Hudud</span>
+    Kirish, welcome-zona, fotozona, fud-kort va hamkorlar chodirlari. Barglar ark kattaligiga yetib, mehmonlarni ko‘chadayoq kutib oldi.
+  </div>
+  <div class="full frame"><img src="i/bb26.jpg" alt="Kirish guruhi" loading="lazy"></div>
+  <div class="wide wrap grid g2" style="margin-top:20px">
+    <img class="r frame" src="i/bb30.jpg" alt="Fotozona" loading="lazy">
+    <img class="r frame" src="i/bb28.jpg" alt="Welcome-zona" loading="lazy">
+  </div>
+  <div class="wide wrap grid g2" style="margin-top:20px">
+    <img class="r frame" src="i/bb32.jpg" alt="Fudtrak" loading="lazy">
+    <img class="r frame" src="i/bb34.jpg" alt="Fud-zona" loading="lazy">
+  </div>
+  <div class="wide wrap grid g2" style="margin-top:clamp(40px,6vw,80px)">
+    <img class="r frame" src="i/bb39.jpg" alt="Hamkor chodiri" loading="lazy">
+    <img class="r frame" src="i/bb37.jpg" alt="Foye" loading="lazy">
+  </div>
+</section>
+
+<!-- PRINT -->
+<div class="txt wrap frame">
+  <span class="k">Poligrafiya</span>
+  Matbuot, VIP, xodimlar va volontyorlar uchun bedjiklar, biletlar va bilaguzuklar: har bir toifa rangidan taniladi.
+</div>
+<div class="wide wrap grid g2">
+  <img class="r frame tilt-l" src="i/bb41.jpg" alt="Bedjiklar" loading="lazy">
+  <img class="r frame tilt-r" src="i/bb43.jpg" alt="Biletlar" loading="lazy">
+</div>
+<div class="wide wrap grid g2" style="margin-top:20px">
+  <img class="r frame" src="i/bb46.jpg" alt="To‘siqlar" loading="lazy">
+  <img class="r frame" src="i/bb48.jpg" alt="Mebel va stoykalar" loading="lazy">
+</div>
+
+<div class="end"><img src="i/bb49.jpg" alt="Osennyaya istoriya" loading="lazy"></div>
+
+<script>
+// Reveal blocks and play videos only while they are on screen. Works both on its own and inside the
+// site's frame: there the frame is as tall as the page, so visibility is measured against the parent window.
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.frame')), vids=[].slice.call(document.querySelectorAll('video'));
+  var host=null; try{ if(window.frameElement && window.parent.innerHeight) host=window.parent }catch(e){}
+  var raf=0;
+  function check(){
+    raf=0;
+    var ih=window.innerHeight, off=0, ph=ih;
+    if(host){ off=window.frameElement.getBoundingClientRect().top; ph=host.innerHeight }
+    // on screen = inside this page's own view and inside the parent window
+    function seen(r,a,b){ return r.top<ih*a && r.bottom>ih*b && r.top+off<ph*a && r.bottom+off>ph*b }
+    els=els.filter(function(e){ if(seen(e.getBoundingClientRect(),.9,.05)){ e.classList.add('in'); return false } return true });
+    vids.forEach(function(v){ if(seen(v.getBoundingClientRect(),1,0)){ if(v.paused){ v.preload='auto'; var p=v.play(); if(p&&p.catch)p.catch(function(){}) } } else if(!v.paused) v.pause() });
+  }
+  function go(){ if(!raf) raf=requestAnimationFrame(check) }
+  addEventListener('scroll',go,{passive:true}); addEventListener('resize',go);
+  if(host){ host.addEventListener('scroll',go,{passive:true,capture:true}); host.addEventListener('resize',go) }
+  go(); setTimeout(go,300);
+})();
+</script>
+</body>
+</html>
