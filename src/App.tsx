@@ -114,7 +114,7 @@ function Nav() {
           <ProjectsMenu label={t(menuLabel)} sections />
         </span>
         <div className="flex overflow-hidden rounded-full border border-white/50">
-          {(['uz', 'ru', 'en'] as const).map((l) => (
+          {(['ru', 'uz', 'en'] as const).map((l) => (
             <button
               key={l}
               // a second tap on "uz" switches the spelling: new alphabet (ş, ç, ō) <-> usual Latin (sh, ch, oʻ)
