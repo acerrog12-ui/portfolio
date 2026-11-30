@@ -332,7 +332,7 @@ export const projectAbout: Record<string, About> = {
     work: { uz: 'Identifikatsiya, 3D hudud dizayni', ru: 'Айдентика, 3D-дизайн территории', en: 'Identity, 3D venue design' },
   },
   'osennyaya-istoriya': {
-    role: designer,
+    role: { uz: 'Dizayner, animator', ru: 'Дизайнер, аниматор', en: 'Designer, animator' },
     title: { uz: 'Sovuq faslda iliq bayram', ru: 'Тёплый праздник в холодное время года', en: 'A warm celebration in the cold season' },
     text: { uz: 'Humo Arenadagi katta kuzgi konsert uçun identifikatsiya va motion dizayn. Bosh qahramon yaltiroq 3D zarang bargi: u har bir ekran, afişa va bilet çetini ōrab turadi.', ru: 'Айдентика и моушен-дизайн большого осеннего концерта в Humo Arena. Главный герой — глянцевый 3D-кленовый лист: он обрамляет каждый экран, афишу и билет.', en: 'Identity and motion design for a big autumn concert at Humo Arena. The hero is a glossy 3D maple leaf framing every screen, poster and ticket.' },
     work: { uz: 'Logotip, sahna animatsiyalari, afişalar, merç, hudud dizayni, poligrafiya', ru: 'Логотип, анимация для сцены, афиши, мерч, оформление территории, полиграфия', en: 'Logo, stage animation, posters, merch, venue design, print' },
