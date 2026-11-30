@@ -158,6 +158,7 @@ export type Project = {
 export const projects: Project[] = [
   { id: 'pepsi', client: 'Pepsi', title: { uz: 'Pepsi Lazzatli Fest', ru: "Pepsi Lazzatli Fest", en: 'Pepsi Lazzatli Fest' }, tags: { uz: 'Key visual · Festival', ru: "Key visual · Фестиваль", en: 'Key visual · Festival' }, videos: ['pepsi-video'] },
   { id: 'chempion', client: 'Mirshakar Fayzullayev', title: { uz: 'CHEMPION stand up', ru: 'CHEMPION stand up', en: 'CHEMPION stand up' }, tags: { uz: 'Key visual · Konsert', ru: "Key visual · Концерт", en: 'Key visual · Concert' }, embed: 'chempion/index.html', full: false },
+  { id: 'osennyaya-istoriya', client: 'Tashkent Events', title: { uz: 'Osennyaya istoriya kuzgi festivali', ru: 'Фестиваль «Осенняя история»', en: 'Osennyaya Istoriya autumn festival' }, tags: { uz: 'Festival identifikatsiyasi · Motion · Event', ru: 'Айдентика фестиваля · Моушн · Ивент', en: 'Festival identity · Motion · Event' }, year: '2026', embed: 'osennyaya/index.html', full: false },
   { id: 'agrobank', client: 'Agrobank', title: { uz: 'Ipoteka kampaniyasi', ru: "Ипотечная кампания", en: 'Mortgage campaign' }, tags: { uz: '3D · Reklama', ru: "3D · Реклама", en: '3D · Advertising' }, videos: ['agrobank-video'] },
   { id: 'fide', client: 'FIDE', title: { uz: 'Rapid va blits bōyiça jahon çempionati', ru: "Чемпионат мира по рапиду и блицу", en: 'World Rapid & Blitz Championships' }, tags: { uz: 'Event · Key visual', ru: "Ивент · Key visual", en: 'Event · Key visual' }, year: '2023', videos: ['fide-video'] },
   { id: 'istedodlar-zamini', client: 'Yoshlar harakati', title: { uz: "Ōzbekiston — Isteʼdodlar zamini", ru: "Узбекистан — земля талантов", en: "Uzbekistan — Land of Talents" }, tags: { uz: 'Sahna dizayni', ru: "Сценография", en: 'Stage design' }, year: '2025' , embed: 'ucfutbol/index.html', full: false },
@@ -330,6 +331,12 @@ export const projectAbout: Record<string, About> = {
     text: { uz: 'Festival uçun logotip, illyustratsiyali vizual uslub va butun hudud dizayni yaratildi. Kiriş arkasidan tortib sahna, fotozonalar va yōlaklargaça hammasi 3Dʼda oldindan kōrsatildi.', ru: 'Логотип, иллюстративный стиль и дизайн всей территории фестиваля. От входной арки до сцены, фотозон и аллей всё было заранее показано в 3D.', en: 'A logo, an illustrated visual style and the design of the whole festival grounds. From the entrance arch to the stage, photo zones and walkways, everything was shown in 3D first.' },
     work: { uz: 'Identifikatsiya, 3D hudud dizayni', ru: 'Айдентика, 3D-дизайн территории', en: 'Identity, 3D venue design' },
   },
+  'osennyaya-istoriya': {
+    role: designer,
+    title: { uz: 'Sovuq faslda iliq bayram', ru: 'Тёплый праздник в холодное время года', en: 'A warm celebration in the cold season' },
+    text: { uz: 'Humo Arenadagi katta kuzgi konsert uçun identifikatsiya va motion dizayn. Bosh qahramon yaltiroq 3D zarang bargi: u har bir ekran, afişa va bilet çetini ōrab turadi.', ru: 'Айдентика и моушен-дизайн большого осеннего концерта в Humo Arena. Главный герой — глянцевый 3D-кленовый лист: он обрамляет каждый экран, афишу и билет.', en: 'Identity and motion design for a big autumn concert at Humo Arena. The hero is a glossy 3D maple leaf framing every screen, poster and ticket.' },
+    work: { uz: 'Logotip, sahna animatsiyalari, afişalar, merç, hudud dizayni, poligrafiya', ru: 'Логотип, анимация для сцены, афиши, мерч, оформление территории, полиграфия', en: 'Logo, stage animation, posters, merch, venue design, print' },
+  },
   'yoshlar-kuni': {
     role: designer,
     title: { uz: 'Bir oy davom etgan yoşlar bayrami', ru: 'Молодёжный праздник длиной в месяц', en: 'A youth celebration that lasted a month' },
@@ -364,7 +371,7 @@ export const categories: Category[] = [
     short: { uz: 'Event visual', ru: 'Event visual', en: 'Event visual' },
     title: { uz: 'Event visual', ru: 'Event visual', en: 'Event visual' },
     text: { uz: 'Katta tadbirlar uçun sahna, ekran va kōrgazma vizuallari', ru: 'Визуалы для сцены, экранов и выставок крупных мероприятий', en: 'Visuals for stages, screens and exhibitions at large events' },
-    projects: ['fide', 'talaba-fest', 'istedodlar-zamini', 'oltin-chinor', 'qahramonlar'],
+    projects: ['osennyaya-istoriya', 'fide', 'talaba-fest', 'istedodlar-zamini', 'oltin-chinor', 'qahramonlar'],
   },
   {
     id: 'branding',
