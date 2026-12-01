@@ -9,7 +9,7 @@ type Ctx = {
   classic: boolean
   setClassic: (c: boolean) => void
 }
-const LangCtx = createContext<Ctx>({ lang: 'uz', setLang: () => {}, t: (v) => v.uz, classic: false, setClassic: () => {} })
+const LangCtx = createContext<Ctx>({ lang: 'ru', setLang: () => {}, t: (v) => v.ru, classic: false, setClassic: () => {} })
 
 // New alphabet -> usual Latin. Capitals become SH/CH inside all-caps words, Sh/Ch otherwise.
 const pairs: Record<string, [string, string]> = { ş: ['sh', 'Sh'], ç: ['ch', 'Ch'], ō: ['o‘', 'O‘'], ğ: ['g‘', 'G‘'] }
@@ -29,24 +29,29 @@ export function toClassic(text: string): string {
 
 function initialLang(): Lang {
   try {
-    const saved = localStorage.getItem('lang')
+    // only a language the visitor picked by hand is remembered ('langPick');
+    // the old 'lang' key was saved on every visit, so it is ignored now
+    const saved = localStorage.getItem('langPick')
     if (saved === 'uz' || saved === 'ru' || saved === 'en') return saved
   } catch {
     /* storage blocked */
   }
-  const nl = navigator.language || ''
-  return nl.startsWith('ru') ? 'ru' : nl.startsWith('uz') ? 'uz' : 'en'
+  // Russian is the site's main language
+  return 'ru'
 }
 
 export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>(initialLang)
-  useEffect(() => {
-    document.documentElement.lang = lang
+  const [lang, setLangState] = useState<Lang>(initialLang)
+  const setLang = (l: Lang) => {
+    setLangState(l)
     try {
-      localStorage.setItem('lang', lang)
+      localStorage.setItem('langPick', l)
     } catch {
       /* storage blocked */
     }
+  }
+  useEffect(() => {
+    document.documentElement.lang = lang
   }, [lang])
   const [classic, setClassic] = useState<boolean>(() => {
     try {
