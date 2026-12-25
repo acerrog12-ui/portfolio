@@ -12,18 +12,18 @@ const say = (v: Record<Lang, string>, l: Lang) => (l === 'uz' ? toClassic(v.uz) 
 
 const intro: Record<Lang, { h: string; p: string; services: string; works: string; clients: string; contact: string }> = {
   ru: {
-    h: 'Достон «Ace» Даминов — графический дизайнер и арт-директор в Ташкенте',
-    p: 'Дизайнер и арт-директор из Ташкента, Узбекистан. Разработка логотипов и фирменного стиля, брендбуки, key visual для рекламных кампаний и фестивалей, 3D-визуализация и 3D-реклама, моушн-дизайн и анимация, сценография и экранная графика для мероприятий, видеопродакшн и AI-контент. Работаю с брендами, банками, госорганизациями и ивент-агентствами по всему Узбекистану и удалённо.',
+    h: 'Достон «Ace» Даминов — графический дизайнер и арт-директор на фрилансе',
+    p: 'Графический дизайнер и арт-директор на фрилансе, из Ташкента: беру заказы удалённо со всего Узбекистана и из других стран. Разработка логотипов и фирменного стиля, брендбуки, key visual для рекламных кампаний и фестивалей, 3D-визуализация и 3D-реклама, моушн-дизайн и анимация, сценография и экранная графика для мероприятий, видеопродакшн и AI-контент. Работаю с брендами, банками, агентствами и частными клиентами; разовые задачи и долгие проекты.',
     services: 'Услуги', works: 'Проекты', clients: 'Клиенты', contact: 'Заказать дизайн',
   },
   uz: {
-    h: 'Doston «Ace» Daminov — Toshkentdagi grafik dizayner va art direktor',
-    p: 'Toshkentlik dizayner va art direktor. Logotip va brend yaratish, brendbuk, reklama kampaniyalari va festivallar uchun key visual, 3D vizualizatsiya va 3D reklama, motion dizayn va animatsiya, tadbirlar uchun sahna dizayni va ekran grafikasi, video production va AI kontent. Butun O‘zbekiston bo‘ylab va masofadan ishlayman.',
+    h: 'Doston «Ace» Daminov — freelance grafik dizayner va art direktor',
+    p: 'Freelance grafik dizayner va art direktor (Toshkent): butun O‘zbekiston va boshqa davlatlardan masofadan buyurtma olaman. Logotip va brend yaratish, brendbuk, reklama kampaniyalari va festivallar uchun key visual, 3D vizualizatsiya va 3D reklama, motion dizayn va animatsiya, tadbirlar uchun sahna dizayni va ekran grafikasi, video production va AI kontent. Brendlar, agentliklar va shaxsiy mijozlar bilan, bir martalik va uzoq loyihalarda ishlayman.',
     services: 'Xizmatlar', works: 'Loyihalar', clients: 'Mijozlar', contact: 'Dizayn buyurtma qilish',
   },
   en: {
-    h: 'Doston “Ace” Daminov — graphic designer and art director in Tashkent, Uzbekistan',
-    p: 'Designer and art director based in Tashkent, Uzbekistan: logo and brand identity design, brand books, key visuals for ad campaigns and festivals, 3D visualization and 3D ads, motion design and animation, stage design and screen graphics for events, video production and AI content. Working with brands, banks and event agencies across Uzbekistan and remotely.',
+    h: 'Doston “Ace” Daminov — freelance graphic designer and art director',
+    p: 'Freelance graphic designer and art director based in Tashkent, Uzbekistan, working remotely with clients worldwide: logo and brand identity design, brand books, key visuals for ad campaigns and festivals, 3D visualization and 3D ads, motion design and animation, stage design and screen graphics for events, video production and AI content. Available for one-off tasks and long-term projects with brands, agencies and individuals.',
     services: 'Services', works: 'Projects', clients: 'Clients', contact: 'Hire me',
   },
 }
@@ -64,14 +64,14 @@ export function seoJsonLd(): string {
     '@id': `${SITE_URL}#person`,
     name: 'Doston Daminov',
     alternateName: ['Достон Даминов', 'Ace', 'Doston Ace Daminov', 'Dostonbek Daminov'],
-    jobTitle: 'Graphic designer & art director',
+    jobTitle: 'Freelance graphic designer & art director',
     url: SITE_URL,
     image: `${SITE_URL}og.jpg`,
     email: `mailto:${contacts.email}`,
     telephone: contacts.phone.replace(/\s/g, ''),
     address: { '@type': 'PostalAddress', addressLocality: 'Tashkent', addressCountry: 'UZ' },
     sameAs: [contacts.telegram, contacts.instagram, contacts.behance],
-    knowsAbout: ['Graphic design', 'Branding', 'Logo design', 'Key visual', '3D visualization', 'Motion design', 'Animation', 'Stage design', 'Event design', 'Video production', 'AI content'],
+    knowsAbout: ['Freelance graphic design', 'Graphic design', 'Branding', 'Logo design', 'Key visual', '3D visualization', 'Motion design', 'Animation', 'Stage design', 'Event design', 'Video production', 'AI content'],
     knowsLanguage: ['uz', 'ru', 'en'],
   }
   const service = {
@@ -134,7 +134,7 @@ export function llmsTxt(): string {
     `- Instagram: ${contacts.instagram}`,
     `- Behance: ${contacts.behance}`,
     '',
-    'Languages: Uzbek, Russian, English. Based in Tashkent, Uzbekistan; works across Uzbekistan and remotely. Leads a team (3D, motion, video, event) for large projects.',
+    'Languages: Uzbek, Russian, English. Freelancer based in Tashkent, Uzbekistan; takes remote orders from anywhere. Leads a team (3D, motion, video, event) for large projects.',
   ]
   return lines.join('\n') + '\n'
 }
